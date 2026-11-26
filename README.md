@@ -1,6 +1,12 @@
 # time-dev: time de desenvolvimento para o Claude Code
 
-Time de desenvolvimento para o [Claude Code](https://claude.com/claude-code), em português do Brasil: **10 skills especialistas** que cobrem o ciclo de um sistema, da ideia ao deploy, e **2 agents revisores** que dão uma segunda opinião sem o viés de quem escreveu o código.
+**Um assistente de IA genérico escreve código, mas não se comporta como um time: não para para perguntar no risco, não prova o que diz e revisa o próprio trabalho com o mesmo viés de quem escreveu. O time-dev dá ao Claude Code os papéis e os protocolos de um time de desenvolvimento.**
+
+Plugin para o [Claude Code](https://claude.com/claude-code), em português do Brasil: **10 skills especialistas** que cobrem o ciclo de um sistema, da ideia ao deploy, e **2 agents revisores** que dão uma segunda opinião sem o viés de quem escreveu o código.
+
+Stack: skills e agents em Markdown (formato de plugin do Claude Code), templates de qualidade em JavaScript (regras ESLint) e Python.
+
+Status: versão **2.1.0** (`.claude-plugin/plugin.json`), licença MIT.
 
 ## Instalar
 
@@ -81,6 +87,14 @@ As skills são genéricas. O seu contexto fica em arquivos opcionais, em `~/.cla
 | `<nome-da-skill>.md` | Qualquer complemento para uma skill específica |
 
 O contexto de cada projeto fica no `CLAUDE.md` e no `docs/` do próprio projeto. As skills leem esses arquivos primeiro.
+
+## O que este projeto mostra
+
+- **Gestão de time aplicada à IA:** cada papel de um time de desenvolvimento (produto, arquitetura, QA, DevOps, segurança, documentação) virou uma skill com responsabilidade clara, e a revisão fica com agents separados de quem constrói.
+- **Processo:** protocolos comuns de comunicação e risco (quando agir sozinho e quando parar e perguntar) e de métricas (todo número com o rastro do cálculo e um teste que prova a regra).
+- **IA aplicada:** engenharia de prompt em escala, com skills, agents, referências e personalização por arquivos locais, sem editar o plugin.
+- **Qualidade e automação:** templates prontos de lint (teto de linhas, sem `console` direto, tela sem acesso direto ao banco) para C#, Python, TypeScript, HTML/SCSS e SQL.
+- **Produto:** distribuído como plugin com marketplace próprio, instalação em dois comandos e documentação em português.
 
 ## Licença
 
