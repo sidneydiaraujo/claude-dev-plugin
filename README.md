@@ -2,11 +2,11 @@
 
 **Um assistente de IA genérico escreve código, mas não se comporta como um time: não para para perguntar no risco, não prova o que diz e revisa o próprio trabalho com o mesmo viés de quem escreveu. O time-dev dá ao Claude Code os papéis e os protocolos de um time de desenvolvimento.**
 
-Plugin para o [Claude Code](https://claude.com/claude-code), em português do Brasil: **10 skills especialistas** que cobrem o ciclo de um sistema, da ideia ao deploy, e **2 agents revisores** que dão uma segunda opinião sem o viés de quem escreveu o código.
+Plugin para o [Claude Code](https://claude.com/claude-code), em português do Brasil: **12 skills especialistas** que cobrem o ciclo de um sistema, da ideia ao deploy, e **2 agents revisores** que dão uma segunda opinião sem o viés de quem escreveu o código.
 
 Stack: skills e agents em Markdown (formato de plugin do Claude Code), templates de qualidade em JavaScript (regras ESLint) e Python.
 
-Status: versão **2.1.0** (`.claude-plugin/plugin.json`), licença MIT.
+Status: versão **2.2.0** (`.claude-plugin/plugin.json`), licença MIT.
 
 ## Instalar
 
