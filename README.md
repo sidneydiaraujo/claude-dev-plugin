@@ -51,6 +51,8 @@ Copy-Item claude-dev-plugin\agents\*.md $HOME\.claude\agents\
 | `security-reviewer` | Segurança enquanto o código é escrito |
 | `tech-writer` | ADR, README, diagramas e especificações |
 | `dev-prompt-engineer` | Transforma um pedido solto em prompt técnico completo |
+| `cartografo` | Gera `docs/CODEBASE_MAP.md`: o modelo principal planeja e subagentes Sonnet leem o código. Adaptado do [cartographer](https://github.com/kingbootoshi/cartographer) (MIT) |
+| `gestor-de-times-ia` | Líder do time: monta a fila de especialistas (até 4), dá critério de sucesso a cada um, confere, faz a retro mensal e orienta quem gere times com IA |
 
 Todas seguem dois protocolos comuns em `skills/_shared/`:
 
@@ -72,6 +74,7 @@ Rodam em contexto isolado e **só leem e relatam**, sem editar nada:
 |---|---|
 | `templates/eslint/` | 3 regras ESLint testadas: teto de 350 linhas, sem `console` direto e tela sem acesso direto ao banco. Inclui configs e `verify.mjs`. Cópia revisada do [vibe-coding-toolkit](https://github.com/soumatheusgomes/vibe-coding-toolkit) (MIT). |
 | `templates/check_max_lines.py` | O mesmo teto de linhas para C#, Python, HTML/SCSS e SQL, com linha de base. |
+| `templates/ESTADO.md` | Modelo do `docs/ESTADO.md` de cada projeto: onde está, próximo passo exato, fontes da verdade. |
 
 O `dev-product-builder` usa esses templates pelo guia `skills/dev-product-builder/references/qualidade-e-refatoracao.md`.
 

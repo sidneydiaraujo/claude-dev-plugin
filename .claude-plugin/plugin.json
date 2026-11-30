@@ -1,7 +1,7 @@
 {
   "name": "time-dev",
-  "version": "2.1.0",
-  "description": "10 especialistas de desenvolvimento em pt-BR (produto, arquitetura, API, banco, UX/UI, QA, DevOps, segurança, documentação e prompts) + 2 agents revisores independentes.",
+  "version": "2.2.0",
+  "description": "12 especialistas de desenvolvimento em pt-BR (produto, arquitetura, API, banco, UX/UI, QA, DevOps, segurança, documentação, prompts, mapa do código e gestão do time) + 2 agents revisores independentes.",
   "author": {
     "name": "Sidney de Araujo",
     "url": "https://github.com/sidneydiaraujo"

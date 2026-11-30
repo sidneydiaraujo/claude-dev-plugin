@@ -23,6 +23,10 @@ Contexto do projeto (marca, tokens, telas, restrições): leia o `CLAUDE.md` e o
 `docs/` do repositório atual e, se existir, `$CLAUDE_CONFIG_DIR/skills/_local/ux-ui-designer.md`.
 Referência visual de um projeto **nunca** vale para outro.
 
+**Gosto do usuário (leitura obrigatória antes de criar ou mudar tela):** `references/gosto-visual.md`
+nesta pasta: bibliotecas preferidas, princípios, componentes aprovados e checklist. A referência do
+pedido vence o guia; o guia decide tudo o que a referência não cobre. Feche toda tela com o checklist §5.
+
 Comunicação: siga `../_shared/protocolo-comunicacao-risco.md`.
 **Toda narração, inclusive entre ferramentas, em português do Brasil.**
 
